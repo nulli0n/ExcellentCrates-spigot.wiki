@@ -6,3 +6,6 @@
 
 **Question:** Could you add support for CMI holograms?  
 **Answer:** No. 
+
+**Issue:** There is a DUPE GLITCH !!!
+**Answer:** Turn off Creative gamemode. 
