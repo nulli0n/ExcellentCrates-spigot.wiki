@@ -2,7 +2,7 @@
 - If your crates/keys does not work in kits, this is **NOT** ExcellentCrates problem, but your kit plugin.
 - If you want give crates/keys on vote, this is **NOT** ExcellentCrates concern, but your voting plugin.
 - If you want to sell crates/keys, this is **NOT** ExcellentCrates concern, but your shop plugin.
-- If you need to create custom items for your crates/keys, this is **NOT** ExcellentCrates concern, but your item plugin.
+- If you want to create custom items for your crates/keys, this is **NOT** ExcellentCrates concern, but your item plugin.
 
 **Question:** Players can not open crates (in spawn), no errors or messages!  
 **Answer:** Check your `spawn-protection` setting, `WorldGuard` flags, other claim/protection plugin settings.
