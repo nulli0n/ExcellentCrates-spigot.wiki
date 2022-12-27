@@ -1,3 +1,6 @@
+# Crate Open Cost
+To make players pay money to open certain crate(s), you have to install [Vault](https://www.spigotmc.org/resources/34315/) and any vault-compatible **Economy** plugin. Then simply go to `/crate editor` and set a money cost for your crate(s).
+
 # Crate Holograms
 
 You can use one of the following hologram plugins to create crate holograms:
