@@ -15,3 +15,6 @@
 
 **Issue:** There is a DUPE GLITCH !!!  
 **Answer:** Turn off Creative gamemode. 
+
+**Issue:** Open cost does not work! Both exp and money!
+**Answer:** You have bypass permissions or you opened a crate via forceopen command.
