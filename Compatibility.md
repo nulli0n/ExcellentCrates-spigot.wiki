@@ -42,6 +42,7 @@ Plugin | Description
 [Citizens](https://www.spigotmc.org/resources/13811/) | Allows you to make certain NPCs open and preview your crates whn interact with them. Set it using in-game editor. Click actions are the same as you set in the **config.yml**.
 [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | Allows you to create holograms above the crate blocks.  Set it using in-game editor.
 [DecentHolograms](https://www.spigotmc.org/resources/96927/) | Allows you to create holograms above the crate blocks.  Set it using in-game editor.
+[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) | Provides a few more Placeholders to use in other plugins.
 
 # ❌ Incompatible/Unsupported Plugins
 Plugin | State | Reason
