@@ -1,1 +1,0 @@
-Please, refer to the [Compatibility](https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Compatibility) page for details.
