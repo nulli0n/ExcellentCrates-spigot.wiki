@@ -32,3 +32,18 @@ You must have to install an engine plugin [NexEngine](https://github.com/nulli0n
 <blockquote>
 <b>Note:</b> Always install the <b>latest</b> release of engine plugin when it says in plugin updates, even if you already have it installed with the same version.
 </blockquote>
+
+# 🧩 Optional Plugins
+There are a few integrations with other plugins available to improve your experience with ExcellentCrates. They all are completely optional!
+
+Plugin | Description
+-- | --
+[Vault](https://www.spigotmc.org/resources/34315/) | Allows you to set money cost for opening crates. You need an vault-compatible economy plugin as well. Set it using in-game editor.
+[Citizens](https://www.spigotmc.org/resources/13811/) | Allows you to make certain NPCs open and preview your crates whn interact with them. Set it using in-game editor. Click actions are the same as you set in the **config.yml**.
+[HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | Allows you to create holograms above the crate blocks.  Set it using in-game editor.
+[DecentHolograms](https://www.spigotmc.org/resources/96927/) | Allows you to create holograms above the crate blocks.  Set it using in-game editor.
+
+# ❌ Incompatible/Unsupported Plugins
+Plugin | State | Reason
+-- | -- | --
+CMI (Holograms) | 🔴 Won't support | Messy API
