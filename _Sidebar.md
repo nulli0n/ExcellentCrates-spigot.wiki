@@ -3,4 +3,18 @@
 <h2>🏠 General</h2>
 <ul>
 <li>🔌 <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Getting-Started">Getting Started</a></li>
+<li>🖇 <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Compatibility">Compatibility</a></li>
+<li>⌨ <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Commands">Commands</a></li>
+<li>⛔ <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Permissions">Permissions</a></li>
+<li>📜 <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/FAQ-&-Known-Issues">FAQ & Common Issues</a></li>
+</ul>
+
+<h2>🧩 Integrations</h2>
+<ul>
+<li>🔖 <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/PlaceholderAPI">PlaceholderAPI</a></li>
+</ul>
+
+<h2>📚 Other</h2>
+<ul>
+<li>📗 <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Internal-Placeholders">Internal Placeholders</a></li>
 </ul>
