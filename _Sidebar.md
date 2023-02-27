@@ -1,1 +1,1 @@
-<h3>🧭 Navigation Menu</h3>
+<h2>🧭 Navigation Menu</h2>
