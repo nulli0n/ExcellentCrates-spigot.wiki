@@ -1,6 +1,10 @@
 There are a bunch of placeholders related to certain plugin objects, which you can use in configs and messages.
 
-**Crate Placeholders:**
+<blockquote>
+⚠ <b>Warning:</b> These placeholders are available inside the plugin configs only! Click <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/PlaceholderAPI">here</a> for a list of <b>PlaceholderAPI</b> placeholders.
+</blockquote>
+
+# Crate Placeholders
 * `%crate_id%` - Crate unique identifier (file name).
 * `%crate_name%` - Crate display name.
 * `%crate_permission_required%` - Displays if crate requires permission.
@@ -23,13 +27,13 @@ There are a bunch of placeholders related to certain plugin objects, which you c
 * `%crate_block_effect_particle_name%` - Particle name of the crate block effect.
 * `%crate_block_effect_particle_data%` - Particle data of the crate block effect.
 
-**Crate Key Placeholders:**
+# Crate Key Placeholders
 * `%key_id%` - Key unique identifier (file name).
 * `%key_name%` - Key display name.
 * `%key_virtual%` - Displays if key is virtual key.
 * `%key_item_name%` - Key item display name.
 
-**Crate Reward Placeholders:**
+# Crate Reward Placeholders
 * `%reward_id%` - Reward unique identifier.
 * `%reward_name%` - Reward display name.
 * `%reward_chance%` - Reward chance.
@@ -40,6 +44,6 @@ There are a bunch of placeholders related to certain plugin objects, which you c
 * `%reward_win_limit_amount%` - Reward win limit amount.
 * `%reward_win_limit_cooldown%` - Reward win cooldown.
 
-**User Placeholders (with reward context):**
+# User Placeholders (with reward context)
 * `%user_reward_win_limit_amount_left%` - Displays amount of possible reward wins.
 * `%user_reward_win_limit_expire_in%` - Displays time a player have to wait to be able to win this reward again.
