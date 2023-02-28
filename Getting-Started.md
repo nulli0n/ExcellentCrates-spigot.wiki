@@ -14,6 +14,10 @@ ExcellentCrates installation is simple:
 </blockquote>
 
 <blockquote>
+⚠ <b>Important:</b> Make sure all optional dependencies are loaded and works without errors. Otherwise the plugin may also fail to load.
+</blockquote>
+
+<blockquote>
 ⚠ <b>Warning:</b> Never use <code>/reload</code> or <code>PlugMan</code> to (un)install plugins! This will break the things until a proper reboot.
 </blockquote>
 
