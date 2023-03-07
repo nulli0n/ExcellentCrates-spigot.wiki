@@ -1,7 +1,7 @@
 <div align="center">
     <h1>Welcome to the ExcellentCrates wiki!</h1>
 <p>
-Before starting, make sure to check the <a href="https://github.com/nulli0n/NexEngine-spigot/wiki">Engine Wiki</a>. It will really help you when working with configs.
+Before starting, make sure to check out the <a href="https://github.com/nulli0n/NexEngine-spigot/wiki">Engine Wiki</a>. It will really help you when working with configs.
 </p>
 
 <p>
@@ -15,6 +15,6 @@ Take a look at <b>Navigation Menu</b> on the right side to browse wiki pages.
 </p>
 
 <p>
-Having issues? Make sure to check <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/FAQ-&-Known-Issues">FAQ</a> first.
+Having issues? Make sure to check out the <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/FAQ-&-Known-Issues">FAQ</a> first.
 </p>
 </div>
