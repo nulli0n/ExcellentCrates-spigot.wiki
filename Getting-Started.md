@@ -1,6 +1,8 @@
 # ⚠ Read before install!
 Make sure your server is _compatible_ and you have all _hard dependencies_ installed: [Compatibility Info](https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Compatibility).
 
+⛔ This plugin is **NOT** available for Aternos and will **NEVER** be! Stop asking about it and look for another crates plugin.
+
 # 🪜 Installation Steps
 ExcellentCrates installation is simple:
 1. Download the plugin from the official [SpigotMC](https://www.spigotmc.org/resources/48732/) page.
