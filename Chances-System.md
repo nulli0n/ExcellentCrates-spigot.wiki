@@ -8,7 +8,7 @@ This page will help you to understand how actually reward chances are work in th
 **Algorhythm Example:**
 1. Let's say we have 3 rewards in a crate: **Apple 10%**, **Melon 25%** and **Pumpkin 30%**.
 2. Sum of their chances are **65** (10 + 25 + 30).
-3. Real chance of each reward is `chance / sum`, so 15% for apple (10 / 65), 39% for melon, and 46% for punpkin.
+3. Real chance for each reward is `chance / sum`, so 15% for apple (10 / 65), 39% for melon, and 46% for punpkin.
 4. If you sum up these values, you will have 100% in total: **15 + 39 + 46 = 100**.
 5. Then, the plugin rolls a random number from **0.01** to **1.0** and loops for each reward.
 6. If rolled number is greater or equal to reward chance, that reward will be rolled out.
