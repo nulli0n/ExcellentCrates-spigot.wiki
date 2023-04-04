@@ -16,5 +16,6 @@
 
 <h2>📚 Other</h2>
 <ul>
+<li>🎡 <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Chances-System">Chances System</a></li>
 <li>📗 <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Internal-Placeholders">Internal Placeholders</a></li>
 </ul>
