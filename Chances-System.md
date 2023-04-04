@@ -10,5 +10,5 @@ This page will help you to understand how actually reward chances are work in th
 2. Sum of their chances are **65** (10 + 25 + 30).
 3. Real chance for each reward is `chance / sum`, so 15% for apple (10 / 65), 39% for melon, and 46% for punpkin.
 4. If you sum up these values, you will have 100% in total: **15 + 39 + 46 = 100**.
-5. Then, the plugin loops for each reward, rolls a random number from **0.01** to **1.0** and multiplies it by total weight (in ascending order).
+5. Then, the plugin loops for each reward, rolls a random number from **0.01** to **1.0** and multiplies it by total weight.
 6. If final value is greater or equal to reward chance, that reward will be rolled out.
