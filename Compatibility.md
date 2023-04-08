@@ -14,7 +14,9 @@ To run ExcellentCrates, you must have at least **Java 17** installed. For suppor
 
 Server Version | Compatibility | Info
 -- | -- | --
-1.19.3 | 🟢 Best | Native. Will produce best results.
+1.19.4 | 🟢 Best | Native. Will produce best results.
+1.19.3 | 🟢 Best | Deprecated. Consider upgrading your server. Support will be dropped in future updates.
+1.19.2 | 🟢 Best | Deprecated. Consider upgrading your server. Support will be dropped in future updates.
 1.18.2 | 🟢 Good | -
 1.17.2 | 🟡 Decent | Deprecated. Consider upgrading your server. Support will be dropped in future updates.
 
@@ -39,7 +41,6 @@ There are a few integrations with other plugins available to improve your experi
 Plugin | Description
 -- | --
 [Vault](https://www.spigotmc.org/resources/34315/) | Allows you to set money cost for opening crates. You need an vault-compatible economy plugin as well. Set it using in-game editor.
-[Citizens](https://www.spigotmc.org/resources/13811/) | Allows you to make certain NPCs open and preview your crates whn interact with them. Set it using in-game editor. Click actions are the same as you set in the **config.yml**.
 [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | Allows you to create holograms above the crate blocks.  Set it using in-game editor.
 [DecentHolograms](https://www.spigotmc.org/resources/96927/) | Allows you to create holograms above the crate blocks.  Set it using in-game editor.
 [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) | Provides a few more [Placeholders](https://github.com/nulli0n/ExcellentCrates-spigot/wiki/PlaceholderAPI) to use in other plugins. You don't need to install any expansions, it's already packed in the plugin.
