@@ -14,6 +14,7 @@ This page will help you to understand how actually reward chances are work in th
 6. If final value is greater or equal to reward chance, that reward will be rolled out.
 
 **Reward Rarities**
+
 The same alhorhythm is applicable for reward rarity chances (the ones in **rarity.yml**). When you open a crate, it will roll a rarity first, and then roll a reward with that rarity.
 
 If you want to disable rarity feature, simply leave only one rarity in the config and remove all their placeholders from GUIs and messages.
