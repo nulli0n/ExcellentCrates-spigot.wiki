@@ -43,6 +43,8 @@ There are a bunch of placeholders related to certain plugin objects, which you c
 * `%reward_commands%` - List of reward commands that will be executed on win.
 * `%reward_win_limit_amount%` - Reward win limit amount.
 * `%reward_win_limit_cooldown%` - Reward win cooldown.
+* `%reward_rarity_name%` - Name of the reward rarity.
+* `%reward_rarity_chance%` - Reward rarity chance (weight).
 
 # User Placeholders (with reward context)
 * `%user_reward_win_limit_amount_left%` - Displays amount of possible reward wins.
