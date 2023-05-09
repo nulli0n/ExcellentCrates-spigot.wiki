@@ -12,3 +12,8 @@ This page will help you to understand how actually reward chances are work in th
 4. If you sum up these values, you will have 100% in total: **15 + 39 + 46 = 100**.
 5. Then, the plugin loops for each reward, rolls a random number from **0.01** to **1.0** and multiplies it by total weight.
 6. If final value is greater or equal to reward chance, that reward will be rolled out.
+
+**Reward Rarities**
+The same alhorhythm is applicable for reward rarity chances (the ones in **rarity.yml**). When you open a crate, it will roll a rarity first, and then roll a reward with that rarity.
+
+If you want to disable rarity feature, simply leave only one rarity in the config and remove all their placeholders from GUIs and messages.
