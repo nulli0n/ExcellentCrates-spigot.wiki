@@ -11,7 +11,6 @@ There are a bunch of placeholders related to certain plugin objects, which you c
 * `%crate_permission%` - Crate permission node.
 * `%crate_animation_config%` - Crate animation config name.
 * `%crate_preview_config%` - Crate preview config name.
-* `%crate_attached_citizens%` - List of attached Citizens NPC Ids.
 * `%crate_opening_cooldown%` - Formatted opening cooldown time.
 * `%crate_opening_cost_money%` - Crate opening money cost.
 * `%crate_opening_cost_exp%` - Crate opening exp levels cost.
