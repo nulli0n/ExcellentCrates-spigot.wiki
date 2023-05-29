@@ -7,7 +7,7 @@ Here is the list of all plugin permissions.
     * `excellentcrates.command.forceopen` - Access to **/crate forceopen** command.
     * `excellentcrates.command.give` - Access to **/crate give** command.
     * `excellentcrates.command.key` - Access to **/crate key** command.
-    * `excellentcrates.command.key.give` - Access to **/crate key give** command.
+    * `excellentcrates.command.key.give` - Access to **/crate key give** and **/crate key giveall** commands.
     * `excellentcrates.command.key.take` - Access to **/crate key take** command.
     * `excellentcrates.command.key.set` - Access to **/crate key set** command.
     * `excellentcrates.command.key.show` - Access to **/crate key show** command.
