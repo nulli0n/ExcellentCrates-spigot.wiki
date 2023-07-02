@@ -14,6 +14,7 @@ Flag **-s** will make silent command execution (target player won't be notified)
     * `/crate key giveall <key> [amount] [-s]` - Give key to all online players.
     * `/crate key take <player> <key> [amount] [-s]` - Take keys from a player.
     * `/crate key set <player> <key> [amount] [-s]` - Set keys amount for a player.
+    * `/crate key inspect [player]` - Inspect [player's] virtual keys.
 * `/crate menu <menu> [player]` - Open crate menu (for a player).
 * `/crate preview <crate> [player]` - Open crate preview (for a player).
 * `/crate resetcooldown <player> <crate>` - Reset player's crate open cooldown.
