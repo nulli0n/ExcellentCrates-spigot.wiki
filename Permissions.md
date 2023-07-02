@@ -10,8 +10,8 @@ Here is the list of all plugin permissions.
     * `excellentcrates.command.key.give` - Access to **/crate key give** and **/crate key giveall** commands.
     * `excellentcrates.command.key.take` - Access to **/crate key take** command.
     * `excellentcrates.command.key.set` - Access to **/crate key set** command.
-    * `excellentcrates.command.key.show` - Access to **/crate key show** command.
-    * `excellentcrates.command.key.show.others` - Access to **/crate key show** command on other players.
+    * `excellentcrates.command.key.show` - Access to **/crate key inspect** command.
+    * `excellentcrates.command.key.show.others` - Access to **/crate key inspect** command on other players.
     * `excellentcrates.command.menu` - Access to **/crate menu** command.
     * `excellentcrates.command.menu.others` - Access to **/crate menu** command on other players.
     * `excellentcrates.command.preview` - Access to **/crate preview** command.
