@@ -35,7 +35,8 @@ There are a bunch of placeholders related to certain plugin objects, which you c
 # Crate Reward Placeholders
 * `%reward_id%` - Reward unique identifier.
 * `%reward_name%` - Reward display name.
-* `%reward_chance%` - Reward chance.
+* `%reward_chance%` - Reward chance (weight).
+* `%reward_real_chance%` - Reward actual chance (NOT weight, depends on chances of other rewards).
 * `%reward_broadcast%` - Displays if reward will broadcast a message on win.
 * `%reward_preview_name%` - Reward preview item display name.
 * `%reward_preview_lore%` - Reward preview item lore.
