@@ -16,7 +16,7 @@ There are a bunch of placeholders related to certain plugin objects, which you c
 * `%crate_last_opener%` - Display name of the latest player opened the crate.
 * `%crate_last_reward%` - Display name of the latest reward rolled in the crate.
 
-## Editor only
+### Editor only
 * `%crate_key_ids%` - List of key ids attached to the crate.
 * `%crate_pushback_enabled%` - Displays if crate pushback is enabled.
 * `%crate_hologram_enabled%` - Displays if crate hologram is enabled.
