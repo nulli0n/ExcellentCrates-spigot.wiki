@@ -19,5 +19,6 @@
 <li>🏆 <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Milestones">Milestones</a></li>
 <li>🖥 <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Virtual-Crates">Virtual Crates</a></li>
 <li>🎡 <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Chances-System">Chances System</a></li>
+<li>💸 <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Open-Cost-Feature">Open Cost Feature</a></li>
 <li>📗 <a href="https://github.com/nulli0n/ExcellentCrates-spigot/wiki/Internal-Placeholders">Internal Placeholders</a></li>
 </ul>
