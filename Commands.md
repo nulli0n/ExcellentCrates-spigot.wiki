@@ -6,7 +6,8 @@ Flag **-s** will make silent command execution (target player won't be notified)
 
 * `/crate [help]` - List of all plugin commands.
 * `/crate reload` - Reload the plugin.
-* `/crate drop <crate> <world> <x> <y> <z>` - Drop crate at specified location in the world.
+* `/crate drop <crate> <x> <y> <z> [world]` - Drop crate at specified world location.
+* `/crate dropkey <key> <x> <y> <z> [world]` - Drop key at specified world location.
 * `/crate open <crate> [player] [-f] [-s]` - Make [player] to [force] open a crate. **-f** flag will open crate ignoring keys and other requirements.
 * `/crate give <player> <crate> [amount] [-s]` - Give crate to a player.
 * `/crate key [help]` - List of all **key** sub-commands.
