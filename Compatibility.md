@@ -40,7 +40,9 @@ There are a few integrations with other plugins available to improve your experi
 
 Plugin | Description
 -- | --
-[Vault](https://www.spigotmc.org/resources/34315/) | Allows you to set money cost for opening crates. You need an vault-compatible economy plugin as well. Set it using in-game editor.
+[Vault](https://www.spigotmc.org/resources/34315/) | Allows you use linked economy plugin for crate open cost feature.
+[CoinsEngine](https://www.spigotmc.org/resources/84121/) | Allows you to use its currencies for crate open cost feature.
+[ProtocolLib](https://www.spigotmc.org/resources/1997/) | Required for internal hologram handler.
 [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays) | Allows you to create holograms above the crate blocks.  Set it using in-game editor.
 [DecentHolograms](https://www.spigotmc.org/resources/96927/) | Allows you to create holograms above the crate blocks.  Set it using in-game editor.
 [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) | Provides a few more [Placeholders](https://github.com/nulli0n/ExcellentCrates-spigot/wiki/PlaceholderAPI) to use in other plugins. You don't need to install any expansions, it's already packed in the plugin.
@@ -48,4 +50,4 @@ Plugin | Description
 # ❌ Incompatible/Unsupported Plugins
 Plugin | State | Reason
 -- | -- | --
-CMI (Holograms) | 🔴 Won't support | Messy API
+N/A | 🔴 - | -
